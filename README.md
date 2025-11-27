@@ -22,8 +22,8 @@
 
 ```bash
 # 1. 複製專案 | Clone repository
-git clone https://github.com/jimmyliao/mcp-maf.git
-cd mcp-maf
+git clone https://github.com/jimmyliao/ms-agentframework.git
+cd ms-agentframework
 
 # 2. 設置與安裝 | Setup and install
 make setup
@@ -312,8 +312,8 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## 📞 支援 | Support
 
-- 問題回報 | Issues: [GitHub Issues](https://github.com/jimmyliao/mcp-maf/issues)
-- 討論區 | Discussions: [GitHub Discussions](https://github.com/jimmyliao/mcp-maf/discussions)
+- 問題回報 | Issues: [GitHub Issues](https://github.com/jimmyliao/ms-agentframework/issues)
+- 討論區 | Discussions: [GitHub Discussions](https://github.com/jimmyliao/ms-agentframework/discussions)
 
 ## 📈 專案狀態 | Project Status
 
