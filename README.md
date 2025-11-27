@@ -9,6 +9,31 @@
 
 **MCP-MAF** is a production-ready implementation of Microsoft Agent Framework integrated with the Model Context Protocol (MCP), providing SSE/HTTP streamable transport for AI agent applications.
 
+## 🎬 示範影片 | Demo Video
+
+查看 MCP-MAF 如何與 Agent Lucy 協同工作，實現 AI 代理功能。
+
+See how MCP-MAF works with Agent Lucy to enable AI agent capabilities.
+
+[📹 觀看完整示範 | Watch Full Demo](docs/assets/agent-lucy.mp4)
+
+<details>
+<summary>📸 示範截圖 | Demo Screenshots (點擊展開 | Click to expand)</summary>
+
+示範影片展示了：
+- ✅ 工具自動載入與註冊 | Automatic tool loading and registration
+- ✅ 即時查詢處理 | Real-time query processing
+- ✅ 多工具協同使用 | Multi-tool collaboration
+- ✅ 結果即時顯示 | Real-time result display
+
+The demo showcases:
+- ✅ Automatic tool loading and registration
+- ✅ Real-time query processing
+- ✅ Multi-tool collaboration
+- ✅ Real-time result display
+
+</details>
+
 ## ✨ 特色 | Features
 
 - ✅ **Microsoft Agent Framework** - 官方 Azure OpenAI 代理框架 | Official Azure OpenAI agent framework
