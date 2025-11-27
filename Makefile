@@ -29,6 +29,13 @@ help:
 	@echo "    make example-standalone  - 執行獨立 Agent 範例"
 	@echo "    make example-sse         - 執行 SSE 客戶端範例"
 	@echo ""
+	@echo "  Quick Tool Testing:"
+	@echo "    make demo-tools      - 展示所有工具資訊"
+	@echo "    make demo-weather    - 快速測試天氣工具"
+	@echo "    make demo-calc       - 快速測試計算器工具"
+	@echo "    make demo-stock      - 快速測試股票查詢工具"
+	@echo "    make demo-all        - 測試所有功能（health + 三個工具）"
+	@echo ""
 	@echo "  Docker:"
 	@echo "    make docker-build   - 建置 Docker 映像"
 	@echo "    make docker-run     - 執行 Docker 容器"
@@ -183,6 +190,44 @@ example-tools:
 	@echo "🎯 Running tools demo..."
 	@echo ""
 	@uv run python examples/tools_demo.py
+
+# ============================================================================
+# 快速工具測試 | Quick Tool Testing
+# ============================================================================
+
+demo-tools:
+	@echo "═══════════════════════════════════════════════════════"
+	@echo "  Lucy Server - 工具展示 | Tools Demo"
+	@echo "═══════════════════════════════════════════════════════"
+	@echo ""
+	@.venv/bin/python examples/tools_demo.py
+
+demo-weather:
+	@echo "🌤️  測試天氣工具 | Testing Weather Tool"
+	@echo "───────────────────────────────────────────────────────"
+	@.venv/bin/python -c "import asyncio, json; from mcp_maf.tools import WeatherTool; tool = WeatherTool(); result = asyncio.run(tool.execute(location='Taipei')); print(json.dumps(result, indent=2, ensure_ascii=False))"
+	@echo ""
+	@echo "✅ 天氣工具測試完成 | Weather tool test completed"
+
+demo-calc:
+	@echo "🧮 測試計算器工具 | Testing Calculator Tool"
+	@echo "───────────────────────────────────────────────────────"
+	@.venv/bin/python -c "import asyncio, json; from mcp_maf.tools import CalculatorTool; tool = CalculatorTool(); result = asyncio.run(tool.execute(expression='123 * 456')); print(json.dumps(result, indent=2, ensure_ascii=False))"
+	@echo ""
+	@echo "✅ 計算器工具測試完成 | Calculator tool test completed"
+
+demo-stock:
+	@echo "📊 測試股票查詢工具 | Testing Stock Price Tool"
+	@echo "───────────────────────────────────────────────────────"
+	@.venv/bin/python -c "import asyncio, json; from mcp_maf.tools import StockPriceTool; tool = StockPriceTool(); result = asyncio.run(tool.execute(stock_code='2330')); print(json.dumps(result, indent=2, ensure_ascii=False))"
+	@echo ""
+	@echo "✅ 股票工具測試完成 | Stock tool test completed"
+
+demo-all: health demo-weather demo-calc demo-stock
+	@echo ""
+	@echo "═══════════════════════════════════════════════════════"
+	@echo "  ✅ 所有工具測試完成 | All tools tested successfully"
+	@echo "═══════════════════════════════════════════════════════"
 
 # ============================================================================
 # Docker

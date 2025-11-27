@@ -1,21 +1,39 @@
-# MCP-MAF
+# Lucy Server
+### Microsoft Agent Framework + MCP Protocol
 
-> Microsoft Agent Framework 與 MCP 協議整合 | Microsoft Agent Framework with MCP Protocol
+> 🤖 **簡單易記的 AI 代理伺服器** | Easy-to-remember AI Agent Server
 
 [![Python Version](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Microsoft Agent Framework](https://img.shields.io/badge/Azure-Agent_Framework-0078D4)](https://github.com/microsoft/agents)
 
-**MCP-MAF** 是 Microsoft Agent Framework 與 Model Context Protocol (MCP) 的生產級實作，提供 SSE/HTTP 串流傳輸，適用於 AI 代理應用程式。
+**Lucy Server** (`ms-agentframework`) 是 Microsoft Agent Framework 與 Model Context Protocol (MCP) 的生產級整合，提供 SSE/HTTP 串流傳輸。
 
-**MCP-MAF** is a production-ready implementation of Microsoft Agent Framework integrated with the Model Context Protocol (MCP), providing SSE/HTTP streamable transport for AI agent applications.
+**Lucy Server** (`ms-agentframework`) is a production-ready integration of Microsoft Agent Framework with Model Context Protocol (MCP), providing SSE/HTTP streamable transport.
 
 ## 🎬 示範影片 | Demo Video
 
-查看 MCP-MAF 如何與 Agent Lucy 協同工作，實現 AI 代理功能。
+<details>
+<summary>📹 <b>點擊觀看 Lucy Server 實際運作</b> | Click to watch Lucy Server in action</summary>
 
-See how MCP-MAF works with Agent Lucy to enable AI agent capabilities.
+<br>
 
-[📹 觀看完整示範 | Watch Full Demo](docs/assets/agent-lucy.mp4)
+https://github.com/jimmyliao/ms-agentframework/assets/docs/assets/agent-lucy.mp4
+
+或直接播放 | Or play directly:
+
+<video width="100%" controls>
+  <source src="docs/assets/agent-lucy.mp4" type="video/mp4">
+  Your browser does not support the video tag. Please <a href="docs/assets/agent-lucy.mp4">download the video</a>.
+</video>
+
+</details>
+
+**示範內容** | **What the demo shows**:
+- ✅ 工具自動載入與註冊 | Automatic tool loading and registration
+- ✅ 即時查詢處理 | Real-time query processing
+- ✅ 多工具協同使用 | Multi-tool collaboration
+- ✅ 結果即時顯示 | Real-time result display
 
 <details>
 <summary>📸 示範截圖 | Demo Screenshots (點擊展開 | Click to expand)</summary>
@@ -45,20 +63,39 @@ The demo showcases:
 
 ## 🚀 快速開始 | Quick Start
 
+### 一行命令啟動 | One-Line Startup
+
+```bash
+# 完整設置並啟動 | Complete setup and start (推薦 | Recommended)
+make quickstart
+```
+
+### 或分步驟執行 | Or step by step
+
 ```bash
 # 1. 複製專案 | Clone repository
 git clone https://github.com/jimmyliao/ms-agentframework.git
 cd ms-agentframework
 
-# 2. 設置與安裝 | Setup and install
-make setup
-make install
+# 2. 一鍵設置安裝 | One-command setup
+make quickstart
 
-# 3. 配置環境變數（已配置 agent-lucy 憑證）| Configure environment
-# .env 檔案已包含 Azure OpenAI 憑證 | .env file includes Azure OpenAI credentials
+# 或手動分步 | Or manual steps:
+# make setup    # 設置環境 | Setup environment
+# make install  # 安裝依賴 | Install dependencies
+# make run      # 啟動伺服器 | Start server
+```
 
-# 4. 啟動伺服器 | Start server
-make run
+### 快速測試工具 | Quick Tool Testing
+
+```bash
+# 測試所有工具 | Test all tools
+make demo-tools
+
+# 或單獨測試 | Or test individually:
+make demo-weather    # 天氣工具 | Weather tool
+make demo-calc       # 計算器 | Calculator
+make demo-stock      # 股票查詢 | Stock price
 ```
 
 ### 伺服器端點 | Server Endpoints
