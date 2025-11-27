@@ -1,33 +1,23 @@
-# Lucy Server
+# ms-agentframework
 ### Microsoft Agent Framework + MCP Protocol
 
-> 🤖 **簡單易記的 AI 代理伺服器** | Easy-to-remember AI Agent Server
+> 🤖 **Production-ready AI Agent Server** | 生產級 AI 代理伺服器
 
 [![Python Version](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Microsoft Agent Framework](https://img.shields.io/badge/Azure-Agent_Framework-0078D4)](https://github.com/microsoft/agents)
 
-**Lucy Server** (`ms-agentframework`) 是 Microsoft Agent Framework 與 Model Context Protocol (MCP) 的生產級整合，提供 SSE/HTTP 串流傳輸。
+**ms-agentframework** 是 Microsoft Agent Framework 與 Model Context Protocol (MCP) 的生產級整合，提供 SSE/HTTP 串流傳輸。
 
-**Lucy Server** (`ms-agentframework`) is a production-ready integration of Microsoft Agent Framework with Model Context Protocol (MCP), providing SSE/HTTP streamable transport.
+**ms-agentframework** is a production-ready integration of Microsoft Agent Framework with Model Context Protocol (MCP), providing SSE/HTTP streamable transport.
 
 ## 🎬 示範影片 | Demo Video
 
-<details>
-<summary>📹 <b>點擊觀看 Lucy Server 實際運作</b> | Click to watch Lucy Server in action</summary>
-
-<br>
-
-https://github.com/jimmyliao/ms-agentframework/assets/docs/assets/agent-lucy.mp4
-
-或直接播放 | Or play directly:
-
 <video width="100%" controls>
-  <source src="docs/assets/agent-lucy.mp4" type="video/mp4">
-  Your browser does not support the video tag. Please <a href="docs/assets/agent-lucy.mp4">download the video</a>.
+  <source src="https://github.com/jimmyliao/ms-agentframework/raw/main/docs/assets/agent-lucy.mp4" type="video/mp4">
+  您的瀏覽器不支援影片播放。請<a href="https://github.com/jimmyliao/ms-agentframework/raw/main/docs/assets/agent-lucy.mp4">下載影片</a>觀看。
+  Your browser does not support the video tag. Please <a href="https://github.com/jimmyliao/ms-agentframework/raw/main/docs/assets/agent-lucy.mp4">download the video</a>.
 </video>
-
-</details>
 
 **示範內容** | **What the demo shows**:
 - ✅ 工具自動載入與註冊 | Automatic tool loading and registration
